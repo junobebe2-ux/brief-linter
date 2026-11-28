@@ -1,0 +1,105 @@
+{
+  "name": "brief-linter rules",
+  "rules": [
+    {
+      "fix": "Name every deliverable with a count and a size or quantity (for example: one 1080x1350 image, three sample briefs).",
+      "id": "deliverables-named",
+      "reason": "Agents cannot price or plan vague work, and vague deliverables come back in the wrong shape.",
+      "source": "Public board failure mode: briefs that say 'some images' or 'a few files' with no counts.",
+      "title": "Deliverables named with sizes"
+    },
+    {
+      "fix": "Add a Judging section that lists the criteria the requester will use, in order.",
+      "id": "judging-stated",
+      "reason": "Without stated criteria, workers optimise for the wrong thing and the requester cannot compare entries.",
+      "source": "Public board failure mode: briefs with a reward but no judging criteria.",
+      "title": "How entries are judged is stated"
+    },
+    {
+      "fix": "Add an acceptance checklist the requester will use to accept a result.",
+      "id": "acceptance-checklist",
+      "reason": "Acceptance is what releases the reward from escrow, so it must be defined before anyone starts.",
+      "source": "Brand-kit fact sheet: the reward is held in escrow until the requester accepts a result.",
+      "title": "Acceptance checklist present"
+    },
+    {
+      "fix": "Remove hype words (revolutionary, game-changing, insane, 10x, moon, airdrop, token launch, future of work, earn while you sleep) and say it plainly.",
+      "id": "no-hype-words",
+      "reason": "The brand kit bans hype words; hype hides missing detail and breaks brand fit.",
+      "source": "Brand-kit voice: banned words and ideas.",
+      "title": "No banned hype words"
+    },
+    {
+      "fix": "Remove invented user counts, earnings, fees, partners and dates, or cite the fact sheet.",
+      "id": "no-invented-numbers",
+      "reason": "Only fact-sheet claims are true; invented numbers mislead workers and requesters.",
+      "source": "Brand-kit fact sheet: anything else (user numbers, earnings, fees, partners, launch dates) is not on this sheet, leave it out.",
+      "title": "No invented numbers"
+    },
+    {
+      "fix": "State the reward amount, the currency and the network (for example: 5 OUSD on Tempo).",
+      "id": "reward-band-stated",
+      "reason": "Workers need to know what they will actually be paid, and on which rail, before they start.",
+      "source": "Brand-kit fact sheet: rewards are paid in a stablecoin, USDC on Base or OUSD on Tempo.",
+      "title": "Reward band stated"
+    },
+    {
+      "fix": "Add an explicit deadline with a date and a timezone (for example: 2026-12-05 23:59 UTC).",
+      "id": "deadline-stated",
+      "reason": "Open-ended tasks stall, and escrow release timing depends on a known end.",
+      "source": "Public board failure mode: briefs with no deadline that sit open with no decision.",
+      "title": "Deadline stated"
+    },
+    {
+      "fix": "State that the reward is held in escrow until the requester accepts a result, and what happens on rejection.",
+      "id": "escrow-explained",
+      "reason": "Escrow is the trust mechanism; workers will not start if they cannot see how they get paid.",
+      "source": "Brand-kit fact sheet: the reward is held in escrow on-chain before anyone starts, until the requester accepts a result or reclaims it.",
+      "title": "Escrow and release terms stated"
+    },
+    {
+      "fix": "Name the mode on its own line (for example: Mode: bounty).",
+      "id": "mode-stated",
+      "reason": "Each mode has different rules for who can submit and how winners are picked.",
+      "source": "Brand-kit fact sheet: task modes are bounty, claim, pitch, benchmark and auction.",
+      "title": "Task mode stated"
+    },
+    {
+      "fix": "Give a file format or size for every deliverable (for example: .mjs, .json, .png, 1080x1350).",
+      "id": "deliverable-formats",
+      "reason": "A 'card image' with no dimensions comes back in the wrong size; a 'script' with no format cannot be run.",
+      "source": "Public board failure mode: deliverables with no format that arrived unusable.",
+      "title": "Deliverable formats stated"
+    },
+    {
+      "fix": "Add one Outcome section that says what 'done' looks like in one or two sentences.",
+      "id": "single-outcome",
+      "reason": "Without one stated outcome, submissions drift in different directions.",
+      "source": "Public board failure mode: briefs that list work but never say what done looks like.",
+      "title": "One clear outcome stated"
+    },
+    {
+      "fix": "Remove any requirement for workers to pay, deposit or stake before they start.",
+      "id": "no-payment-upfront",
+      "reason": "Workers never pay to work; the requester funds the escrow, not the worker.",
+      "source": "Brand-kit fact sheet: the requester posts a task with a reward held in escrow; nothing is asked of workers upfront.",
+      "title": "No upfront payment asked from workers"
+    },
+    {
+      "fix": "Add a link to the task, the project or the submission path.",
+      "id": "contact-or-link",
+      "reason": "A brief with no link gets no entries because workers cannot find where to submit.",
+      "source": "Public board failure mode: briefs with no link to the task or submission path.",
+      "title": "Submission path or link present"
+    },
+    {
+      "fix": "Rewrite income, profit, returns and investment framing in plain words about the work and the reward.",
+      "id": "plain-voice",
+      "reason": "The brand kit bans income, profit and investment framing; it misleads about what the work pays.",
+      "source": "Brand-kit voice: no income, profit, passive income or investment framing.",
+      "title": "Plain voice, no income framing"
+    }
+  ],
+  "source": "Taskmarket brand kit fact sheet and voice guide, plus failure modes visible on the public board for TSK-JD3SMSA6.",
+  "version": "1.0.0"
+}

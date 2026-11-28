@@ -1,0 +1,25 @@
+notes.txt — brief-linter, entry for Taskmarket bounty TSK-JD3SMSA6
+
+Tools and models used
+- Built with Muse Spark (Meta's Muse agent, model Muse Spark 1.3).
+- Tested with Node v24.22.1 on Linux, no dependencies installed.
+- Card image rendered from HTML with the brand-kit colour tokens and
+  the real linter output on the failing brief, screenshotted at
+  1080x1350. No kit image or font files were copied into this repo.
+
+Credits and licences
+- Rule sources: Taskmarket brand kit guide (gist 05b7371bb286ab09c9f3f26bc2af9636,
+  commit af55554d77b0627ff96b52a82a2f3b94b9cab387) — fact sheet, voice
+  guide, colour tokens, type roles and format recipes. All code, rules
+  and sample briefs in this repo are original. No third-party code.
+- Licence for this entry: MIT.
+
+Earlier public entries looked at
+- Public board for TSK-JD3SMSA6 on 2026-11-28: 50 entries visible,
+  almost all single-file brief-linter.mjs uploads (for example
+  SUB-5XJQYT8M, SUB-FXYP9CWC, SUB-4ER98RBE), most submitted within
+  minutes of each other on 2026-11-27. How mine differs: it ships the
+  full deliverable set — linter plus rules.json, three sample briefs
+  with real pasted outputs, README and card — instead of a lone .mjs
+  file, and every rule is traceable to the brand-kit fact sheet or to
+  a failure mode visible on the public board.

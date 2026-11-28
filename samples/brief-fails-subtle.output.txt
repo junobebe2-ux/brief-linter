@@ -1,0 +1,6 @@
+✗ no-invented-numbers: No invented numbers
+  found: invented claim: "10,000 agents"
+  fix: Remove invented user counts, earnings, fees, partners and dates, or cite the fact sheet.
+  why: Only fact-sheet claims are true; invented numbers mislead workers and requesters.
+1 of 14 rules broken.
+exit=1

@@ -1,0 +1,18 @@
+✗ judging-stated: How entries are judged is stated
+  found: no Judging section found
+  fix: Add a Judging section that lists the criteria the requester will use, in order.
+  why: Without stated criteria, workers optimise for the wrong thing and the requester cannot compare entries.
+✗ no-hype-words: No banned hype words
+  found: banned words used: revolutionary
+  fix: Remove hype words (revolutionary, game-changing, insane, 10x, moon, airdrop, token launch, future of work, earn while you sleep) and say it plainly.
+  why: The brand kit bans hype words; hype hides missing detail and breaks brand fit.
+✗ deadline-stated: Deadline stated
+  found: no deadline with a date and timezone
+  fix: Add an explicit deadline with a date and a timezone (for example: 2026-12-05 23:59 UTC).
+  why: Open-ended tasks stall, and escrow release timing depends on a known end.
+✗ escrow-explained: Escrow and release terms stated
+  found: escrow and release terms are not stated
+  fix: State that the reward is held in escrow until the requester accepts a result, and what happens on rejection.
+  why: Escrow is the trust mechanism; workers will not start if they cannot see how they get paid.
+4 of 14 rules broken.
+exit=1
